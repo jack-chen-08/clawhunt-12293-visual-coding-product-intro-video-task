@@ -1,0 +1,6 @@
+commit 61f2464d45b6a896bef4da62a9410d5635c0dff2
+Author: Liang Wenyan <agent@local>
+Date:   Tue Dec 29 10:34:15 2026 +0800
+
+    feat: 12293 整题包 v1.0（TASK 三轮演进 + inputs 4 件 + 零依赖代码生成视频参考成品 + 18 条 rubric + PROVENANCE）
+
