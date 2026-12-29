@@ -1,0 +1,44 @@
+{
+ "meta0": "帧 0 / 1151 · 0.00s · 镜头 品牌开场 · beats 0/2 · ck=d3d8de62",
+ "data_loaded": true,
+ "meta_480": "帧 480 / 1151 · 20.00s · 镜头 对比 · beats 2/3 · ck=942af6e1",
+ "cap_480": "对比看看差多少",
+ "d480_len": 797194,
+ "same_frame_same_pixels": true,
+ "frame0_differs_from_480": true,
+ "trans": {
+  "f95": {
+   "active": false,
+   "mix": 0,
+   "fromSceneIndex": -1
+  },
+  "f96": {
+   "active": true,
+   "mix": 0,
+   "fromSceneIndex": 0
+  },
+  "f102": {
+   "active": true,
+   "mix": 0.5,
+   "fromSceneIndex": 0
+  },
+  "f108": {
+   "active": false,
+   "mix": 0,
+   "fromSceneIndex": -1
+  }
+ },
+ "d102_len": 499790,
+ "after_play_meta": "帧 124 / 1151 · 5.17s · 镜头 痛点 · beats 1/3 · ck=1f76a0f4",
+ "after_jump_meta": "帧 408 / 1151 · 17.00s · 镜头 对比 · beats 0/3 · 转场 0.000 · ck=33245571",
+ "after_scrub_meta": "帧 450 / 1151 · 18.75s · 镜头 对比 · beats 1/3 · ck=bfb383ca",
+ "after_next_meta": "帧 451 / 1151 · 18.79s · 镜头 对比 · beats 1/3 · ck=cf68cbda",
+ "after_arrow_meta": "帧 450 / 1151 · 18.75s · 镜头 对比 · beats 1/3 · ck=bfb383ca",
+ "hash": "5a78b06c",
+ "srt_head": "1 / 00:00:00,000 --> 00:00:04,000 / 岚川 LJ-2 静音除湿机",
+ "reload_same_pixels": true,
+ "scroll_w": 1400,
+ "js_errors": [],
+ "fails": [],
+ "result": "PASS"
+}
